@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@anthropic-ai/claude-code": "^1.0.0",
+    "@anthropic-ai/claude-code": "^2.1.7",
     "@octokit/rest": "^22.0.0",
     "@octokit/auth-token": "^6.0.0",
     "@octokit/types": "^14.0.0",
